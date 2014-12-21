@@ -1,7 +1,7 @@
-# Deslizador Lineal UTN
-Autor: Ernesto Palacios
+#Deslizador Lineal UTN
+######Autor: Ernesto Palacios - Universidad Técnica del Norte
 
-## Introducción
+##Introducción
 
 El presente trabajo de grado describe el diseño e implementación de un sistema modular para realizar prácticas de servomecanismos y control, el cual brinda a los estudiantes de la Facultad de Ingeniería en Ciencias Aplicadas tener mayor flexibilidad a la hora de realizar sus proyectos.
 
@@ -13,5 +13,9 @@ A la hora de realizar prácticas de control ya que se pueden utilizar diferentes
 ### Distribución del proyecto
 
 Se ha distribuido el proyecto en carpetas que representan cada subsistema.
+
+[IMAGEN CARPETAS]
+
+
 
 

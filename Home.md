@@ -38,6 +38,11 @@ alt="PRESENTACION DEL ANTEPROYECTO" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/rciYwd7sMjk/0.jpg" 
 alt="FUNCIONAMIENTO DEL DESLIZADOR" width="240" height="180" border="10" /></a>
 
+####Otros tipos de deslizador
 
+https://www.youtube.com/watch?v=JBuuvsSqFFk
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=JBuuvsSqFFk
+" target="_blank"><img src="http://img.youtube.com/vi/JBuuvsSqFFk/0.jpg" 
+alt="TIPOS DE DESLIZADOR" width="240" height="180" border="10" /></a>
 

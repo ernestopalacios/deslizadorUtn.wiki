@@ -1,6 +1,5 @@
 #Deslizador Lineal UTN
-######Autor: [Ernesto Palacios](https://plus.google.com/+VladPalacios/posts "Perfil G+") - [Universidad Técnica del Norte](http://utn.edu.ec/ "UTN - Ibarra")
-######E-mail: mecatronica@gmail.com
+######Autor: [Ernesto Palacios](https://www.youtube.com/channel/UCf0lYw_2mCJs24QBADc4J2w "Canal de YouTube") - [Universidad Técnica del Norte](http://utn.edu.ec/ "UTN - Ibarra")
 
 ![Deslizador Lineal UTN](https://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7UzFVc2o4NmlLZ1k)
 
@@ -32,6 +31,12 @@ Se ha distribuido el proyecto en carpetas que representan cada subsistema.
 
 ### Funcionamiento
 
+####Anteproyecto:
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=ixD93ARN_CQ
+" target="_blank"><img src="http://img.youtube.com/vi/ixD93ARN_CQ/0.jpg" 
+alt="PRESENTACION DEL ANTEPROYECTO" width="240" height="180" border="10" /></a>
+
+####Funcionamiento
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=rciYwd7sMjk
 " target="_blank"><img src="http://img.youtube.com/vi/rciYwd7sMjk/0.jpg" 
 alt="FUNCIONAMIENTO DEL DESLIZADOR" width="240" height="180" border="10" /></a>

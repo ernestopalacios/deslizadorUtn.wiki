@@ -1,5 +1,6 @@
 #Deslizador Lineal UTN
-######Autor: Ernesto Palacios - Universidad Técnica del Norte
+######Autor: [Ernesto Palacios](https://plus.google.com/+VladPalacios/posts "Perfil G+") - [Universidad Técnica del Norte](http://utn.edu.ec/ "UTN - Ibarra")
+######E-mail: mecatronica@gmail.com
 
 ![Deslizador Lineal UTN](https://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7UzFVc2o4NmlLZ1k)
 

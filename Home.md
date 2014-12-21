@@ -10,11 +10,24 @@ niveles de abstracción, liberando al estudiante de los detalles de implementaci
 
 A la hora de realizar prácticas de control ya que se pueden utilizar diferentes tipos de programación, el control puede ser implementado utilizando LabVIEW, Matlab o un microcontrolador, y ser desplegado en el deslizador de una manera rápida. Es posible modificar el código del controlador y volverlo a ejecutar de una manera rápida, si el servomotor estuviera controlado por un PLC se necesitaría volver a programar el dispositivo con cada cambio del programa, en cambio al utilizar este sistema eso no es necesario ya que el control del sistema lo realiza el programa del estudiante directamente.
 
+### Configuración Inicial
+
+* [Instalar las librerías](https://github.com/ernestopalacios/deslizadorUtn/wiki/librerias)
+* [Configurar la comunicación serial](https://github.com/ernestopalacios/deslizadorUtn/wiki/serial)
+* [Configurar la comunicación Ethernet](https://github.com/ernestopalacios/deslizadorUtn/wiki/ethernet)
+
+
 ### Distribución del proyecto
 
 Se ha distribuido el proyecto en carpetas que representan cada subsistema.
 
 [IMAGEN CARPETAS]
+
+* [Documentación](https://github.com/ernestopalacios/deslizadorUtn/wiki/Documentacion)
+* [Subsistema Mecánico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Mec%C3%A1nico)
+* [Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)
+* [Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)
+
 
 
 

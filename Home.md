@@ -19,7 +19,6 @@ A la hora de realizar prácticas de control ya que se pueden utilizar diferentes
 * [Configurar la comunicación serial](https://github.com/ernestopalacios/deslizadorUtn/wiki/serial)
 * [Configurar la comunicación Ethernet](https://github.com/ernestopalacios/deslizadorUtn/wiki/ethernet)
 
-
 ### Distribución del proyecto
 
 Se ha distribuido el proyecto en carpetas que representan cada subsistema.
@@ -31,7 +30,11 @@ Se ha distribuido el proyecto en carpetas que representan cada subsistema.
 * [Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)
 * [Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)
 
+### Funcionamiento
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=rciYwd7sMjk
+" target="_blank"><img src="http://img.youtube.com/vi/rciYwd7sMjk/0.jpg" 
+alt="FUNCIONAMIENTO DEL DESLIZADOR" width="240" height="180" border="10" /></a>
 
 
 

@@ -19,12 +19,12 @@ A la hora de realizar prácticas de control se pueden utilizar diferentes tipos 
 
 Se ha distribuido el proyecto en carpetas que representan cada subsistema.
 
-[IMAGEN CARPETAS]
+![Carpetas del Proyecto](http://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7bkY1NEJsaUMyY00)
 
-* [Documentación](https://github.com/ernestopalacios/deslizadorUtn/wiki/Documentacion)
-* [Subsistema Mecánico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Mec%C3%A1nico)
-* [Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)
-* [Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)
+* [Documentación](https://github.com/ernestopalacios/deslizadorUtn/wiki/Documentacion)(-> deslizadorlineal)
+* [Subsistema Mecánico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Mec%C3%A1nico)(-> deslizador)
+* [Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)(-> mbed)
+* [Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)(-> labview)
 
 ### Funcionamiento
 

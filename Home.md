@@ -21,10 +21,10 @@ Se ha distribuido el proyecto en carpetas que representan cada subsistema.
 
 ![Carpetas del Proyecto](http://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7bkY1NEJsaUMyY00)
 
-* [Documentación](https://github.com/ernestopalacios/deslizadorUtn/wiki/Documentacion)(-> deslizadorlineal)
-* [Subsistema Mecánico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Mec%C3%A1nico)(-> deslizador)
-* [Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)(-> mbed)
-* [Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)(-> labview)
+* (mbed)[Subsistema Electrónico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Electr%C3%B3nico)
+* (labview)[Subsistema de Control](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-de-Control)
+* (deslizadorlineal)[Documentación](https://github.com/ernestopalacios/deslizadorUtn/wiki/Documentacion)
+* (deslizador)[Subsistema Mecánico](https://github.com/ernestopalacios/deslizadorUtn/wiki/Subsistema-Mec%C3%A1nico)
 
 ### Funcionamiento
 

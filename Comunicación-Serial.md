@@ -4,7 +4,7 @@ Para establecer comunicación serial con el dispositivo se lo puede realizar de 
 
 Para poder utilizar este método es necesario primeramente instalar los Drivers para la comunicación serial en Windows, los mismos se pueden encontrar en el siguiente enlace: [Windows Driver](http://developer.mbed.org/media/downloads/drivers/mbedWinSerial_16466.exe)
 
-![Conexion Serial-USB)(http://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7YXVNbHB2TUF4X28 "Configuración Serial-USB")
+![Conexion Serial-USB](http://drive.google.com/uc?export=view&id=0BzB5OwrsWbU7YXVNbHB2TUF4X28 "Configuración Serial-USB")
 
 
 

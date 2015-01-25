@@ -11,8 +11,8 @@ A la hora de realizar prácticas de control se pueden utilizar diferentes tipos 
 
 ### Configuración Inicial
 
-* [Instalar las librerías](https://github.com/ernestopalacios/deslizadorUtn/wiki/Instalaci%C3%B3n-de-Librerias)
 * [Configurar la comunicación serial](https://github.com/ernestopalacios/deslizadorUtn/wiki/Comunicaci%C3%B3n-Serial)
+* [Preaparar las librerías](https://github.com/ernestopalacios/deslizadorUtn/wiki/Instalaci%C3%B3n-de-Librerias)
 * [Configurar la comunicación Ethernet](https://github.com/ernestopalacios/deslizadorUtn/wiki/Comunicaci%C3%B3n-Ethernet)
 
 ### Distribución del proyecto
